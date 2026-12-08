@@ -70,7 +70,7 @@ Robot arm kinematics and workspace scripts in MATLAB: [robot-arm-kinematics-matl
 - Supply Training Academy: AutoCAD and Arduino training (summer training certificate)
 - Simplex Company: CNC machine manufacturing workshop (7 days), 2025
 - Solmax: Maintenance engineering training certificate, 2024
-- KIA Motors Aftersales (EIM): Aftersales training course, 2024
+- KIA Motors (EIM): Car maintenance training course, 2024
 
 ## Languages
 
