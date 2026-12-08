@@ -1,10 +1,10 @@
-# Mostafa Ahmed Ramdan
+# Mustafa Ahmed Ramdan
 
 **Mechatronics Engineer**
 
 +201113986260 · mustafa.ahmed.ramdan@gmail.com · [LinkedIn](https://linkedin.com/in/mustafa-ahmed-r362985) · Beni Suef, Egypt (willing to relocate to the job site)
 
-[CV (PDF)](Mostafa%20Ahmed%20Ramdan.pdf)
+[CV (PDF)](Mustafa%20Ahmed%20Ramdan.pdf)
 
 ## Professional summary
 
