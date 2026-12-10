@@ -8,11 +8,11 @@
 
 ## Professional summary
 
-Mechatronics engineer (B.Sc., Higher Institute of Engineering, 6th of October City, May 2026) with hands-on industrial maintenance experience: electrical maintenance of presses and production lines in the plant general electrical department, PLC troubleshooting, preventive maintenance and electromechanical fault diagnosis. Skilled in MATLAB/Simulink, motor control (DC/Stepper, VFD/inverter programming), PID tuning, Arduino-based control and PLC ladder logic, with hands-on wiring on Mitsubishi, Omron and Delta systems with the team. Seeking a maintenance, automation or mechatronics engineering role.
+Mechatronics engineer (B.Sc., Higher Institute of Engineering, 6th of October City, May 2026) with hands-on industrial maintenance experience: electrical maintenance of presses, glaze lines and kilns in the plant general electrical department, PLC troubleshooting, preventive maintenance and electromechanical fault diagnosis. Skilled in MATLAB/Simulink, motor control (DC/Stepper, VFD/inverter programming), PID tuning, Arduino-based control and PLC ladder logic, with hands-on wiring on Mitsubishi, Omron and Delta systems with the team. Seeking a maintenance, automation or mechatronics engineering role.
 
 ## Technical skills
 
-- **PLC ladder logic:** Builds ladder diagrams and understands the process logic. Hands-on wiring and connections on Mitsubishi, Omron and Delta systems with the team.
+- **PLC & Ladder Logic:** Classic control, PLC wiring and I/O connections, and drawing PLC circuits and ladder diagrams; ladder logic programming on Mitsubishi, Omron and Delta systems.
 - **Maintenance & Fluid Power:** Preventive Maintenance, Troubleshooting, Foundational Hydraulics and Pneumatics, Circuit Analysis
 - **Control & Embedded Systems:** Motor Control (DC/Stepper), VFD/Inverter Programming, PID Tuning, Embedded Systems Design, G-code, Industrial Automation, Arduino, ESP32, Sensor Integration
 - **Software & Tools:** MATLAB/Simulink, AutoCAD, SolidWorks, Arduino IDE, MS Office
@@ -26,8 +26,11 @@ B.Sc. in Mechatronics Engineering | GPA 2.91 (Good/High) | Graduation project: E
 ## Professional experience
 
 **Maintenance Engineer | Ceramica Gloria** — Jun 2026 - Oct 2026, Beni Suef, Egypt, Full time
-- Electrical maintenance in the general electrical department, on the presses and production lines at a ceramics plant.
-- Troubleshot PLC faults.
+- Electrical maintenance in the general electrical department, on the presses and the glaze lines at a ceramics plant.
+- Did the electrical work on the kilns.
+- Wired the ignition burners.
+- Troubleshot PLC faults, and worked on PLC wiring and connections.
+- Drew PLC circuits and ladder diagrams.
 - Handled electrical faults on an older machine to keep it running smoothly with few breakdowns, so production could continue.
 
 **Engineering Intern | Simplex Company, CNC Machine Manufacturing** — Aug 2025, Giza, Egypt
