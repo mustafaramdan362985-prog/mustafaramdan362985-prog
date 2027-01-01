@@ -8,14 +8,15 @@
 
 ## Professional summary
 
-Mechatronics engineer (B.Sc., Higher Institute of Engineering, 6th of October City, May 2026) with hands-on industrial maintenance experience: electrical maintenance of presses, glaze lines and kilns in the plant general electrical department, PLC troubleshooting, preventive maintenance and electromechanical fault diagnosis. Skilled in MATLAB/Simulink, motor control (DC/Stepper, VFD/inverter programming), PID tuning, Arduino-based control and PLC ladder logic, with hands-on PLC wiring and connections in the plant. Seeking a maintenance, automation or mechatronics engineering role.
+Mechatronics engineer (B.Sc., Higher Institute of Engineering, 6th of October City, May 2026) with hands-on industrial maintenance experience: electrical maintenance of presses, glaze lines and kilns in the plant general electrical department, PLC troubleshooting, preventive maintenance and electromechanical fault diagnosis. Professional user of MATLAB and Simulink: modelling, control-logic simulation and PID tuning, used in the graduation project and in the CNC lathe control project. Skilled in motor control (DC/Stepper, VFD/inverter programming), Arduino-based control and PLC ladder logic, with hands-on PLC wiring and connections in the plant. Seeking a maintenance, automation or mechatronics engineering role.
 
 ## Technical skills
 
+- **MATLAB & Simulink (core tools):** modelling, control-logic simulation, PID tuning, and the Robotics Toolbox; used in the graduation project and in the CNC lathe control project.
 - **PLC & Ladder Logic:** Classic control, PLC wiring and I/O connections, drawing PLC circuits and ladder diagrams, and ladder logic programming.
 - **Maintenance & Fluid Power:** Preventive Maintenance, Troubleshooting, Foundational Hydraulics and Pneumatics, Circuit Analysis
 - **Control & Embedded Systems:** Motor Control (DC/Stepper), VFD/Inverter Programming, PID Tuning, Embedded Systems Design, G-code, Industrial Automation, Arduino, ESP32, Sensor Integration
-- **Software & Tools:** MATLAB/Simulink, AutoCAD, SolidWorks, Arduino IDE, MS Office
+- **Software & Tools:** AutoCAD, SolidWorks, Arduino IDE, MS Office
 - **Design & Prototyping:** Mechanical Design Principles, CAM, 3D Printing, Circuit Design (Eagle, Fritzing)
 
 ## Education
